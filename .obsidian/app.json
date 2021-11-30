@@ -1,0 +1,8 @@
+{
+  "newLinkFormat": "relative",
+  "newFileLocation": "current",
+  "newFileFolderPath": "",
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "./file",
+  "useMarkdownLinks": true
+}

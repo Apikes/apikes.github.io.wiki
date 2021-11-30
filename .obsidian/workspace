@@ -1,0 +1,133 @@
+{
+  "main": {
+    "id": "1480ef051adea99f",
+    "type": "split",
+    "children": [
+      {
+        "id": "addcd0fa358e99a7",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "technologies.md",
+            "mode": "preview"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ccf6288d9991ac5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a2c707a8d9d3310",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c212b965a4dd46e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "fa8a637c69306c3e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8ceab98139888d57",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d62c3f799fd8d2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee4a46c5c0725940",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "technologies.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "e99a067c3c16198e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "27ee2afee3a21763",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "technologies.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6c9d8b63891fb43c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "active": "addcd0fa358e99a7",
+  "lastOpenFiles": [
+    "technologies.md",
+    "Services/Video&Photo.md",
+    "Services/fff.md",
+    "work/tzn/1c.md",
+    "Soft/Dev/VisualStudio.md",
+    "Soft/Dev/jekyll.md",
+    "work/tzn/Printer.md",
+    "work/tzn/file/base1c2.png",
+    "work/tzn/file/base1c 2.png",
+    "work/tzn/file/base1c 1.png"
+  ]
+}
